@@ -1,0 +1,400 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Cinzel+Decorative:wght@700;900&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, serif;
+
+    background: linear-gradient(
+        rgba(230, 225, 225, 0.75),
+        rgba(248, 242, 242, 0.85)
+    ),
+    url("../images/background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: white;
+}
+header {
+    background:
+        linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+        url("../images/BLEACH.jpg") center/cover no-repeat;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #e63939;
+}
+
+header h1 {
+
+    font-family: 'Cinzel Decorative', serif;
+    color: #ff3030;
+    font-size: 45px;
+    font-weight: 900;
+    letter-spacing: 7px;
+    padding: 20px;
+    text-shadow: 0 0 10px #ff0000,
+                 0 0 25px rgba(255,0,0,0.6);
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff3030;
+    text-shadow: 0 0 10px #ff0000;
+}
+
+.hero {
+    height: 550px;
+    background:
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.8)),
+        url("../images/BleachH.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h2 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    color: #ff3030;
+    text-shadow: 3px 3px 0 #500000,
+                 0 0 15px rgba(218, 212, 212, 0.6);
+}
+
+.hero p {
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    color: #eee;
+}
+
+.btn {
+    background: #e63939;
+    padding: 13px 25px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-weight: 800;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #111;
+}
+
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    color: #ff3030;
+    text-shadow: 0 0 12px rgba(234, 224, 224, 0.35);
+    margin-bottom: 35px;
+}
+
+.section > p {
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+.section p {
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.7;
+    letter-spacing: 0.7px;
+}
+
+.dark {
+    background: #1c1c1c;
+}
+
+
+.arc-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.arc {
+    background: #f4ecec;
+    padding: 30px;
+    border-left: 4px solid #e63939;
+    text-align: left;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.arc h3 {
+    font-family: 'Cinzel', serif;
+    color: #ff4444;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.arc p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.character-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.character {
+    background: #222;
+    padding: 15px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.character img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.character h3 {
+    font-family: 'Cinzel', serif;
+    color: #ff4444;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px rgba(255,0,0,0.3);
+    margin-bottom: 10px;
+}
+
+.character h4 {
+    font-family: 'Rajdhani', sans-serif;
+    color: #f5a1a1;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.character p {
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.arc:hover,
+.character:hover {
+    background: #8b0000;
+    border: 1px solid #ff3333;
+    box-shadow: 0 0 20px rgba(230, 57, 57, 0.6);
+    transform: scale(1.08);
+    z-index: 10;
+    position: relative;
+}
+
+.arc:active,
+.character:active {
+    background: #f5931c;
+    transform: scale(1.90);
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+select,
+textarea {
+    padding: 15px;
+    background: #a9a3a3;
+    color: white;
+    border: 1px solid #555;
+    font-size: 16px;
+    font-family: 'Rajdhani', sans-serif;
+    transition: 0.3s;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+    border-color: #e63939;
+    box-shadow: 0 0 10px rgba(230, 57, 57, 0.5);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #ff3030;
+    box-shadow: 0 0 10px rgba(230, 57, 57, 0.5);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+button {
+    padding: 15px;
+    background: #e63939;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: 'Cinzel', serif;
+    font-weight: 800;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #8b0000;
+    box-shadow: 0 0 15px #e63939;
+}
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+    line-height: 2;
+}
+
+footer h3 {
+    font-family: 'Cinzel Decorative', serif;
+    color: #ff3030;
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+footer p {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.card.arc,
+.card.character {
+    background: #222 !important;
+    color: rgb(181, 144, 88) !important;
+    border: 1px solid transparent;
+}
+
+.card.arc:hover,
+.card.character:hover {
+    background: #8b0000 !important;
+}
+
+.card.arc .card-body,
+.card.character .card-body {
+    padding: 20px;
+}
+
+.card.character img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header h1 {
+        font-size: 35px;
+        letter-spacing: 4px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        font-size: 11px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .hero {
+        height: 450px;
+    }
+
+    .section {
+        padding: 60px 15px;
+    }
+
+    .section h2 {
+        font-size: 25px;
+        letter-spacing: 2px;
+    }
+
+    .arc h3,
+    .character h3 {
+        font-size: 17px;
+    }
+
+    .character img {
+        height: 250px;
+    }
+}
